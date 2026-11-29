@@ -28,7 +28,7 @@ export function readMessageCorpus(id: MessageCorpusId): MessageCorpusDocument {
   return assertCorpusDoc(raw, file)
 }
 
-/** Resilience bench rows (synthetic + social corpus) for spatial / local-ai harnesses. */
+/** Resilience bench rows (synthetic + social corpus) for ai-local harnesses. */
 export function loadResilienceBenchMessages(): MessageRow[] {
   const synthetic = readMessageCorpus('resilience-synthetic')
   const social = readMessageCorpus('resilience-social')

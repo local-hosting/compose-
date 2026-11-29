@@ -44,9 +44,9 @@ export type ReportMapExpect = {
   place_id?: string | null
 }
 
-/** Gold or tightened rubric for live local-ai compose eval (optional). */
+/** Gold or tightened rubric for live ai-local compose eval (optional). */
 export type ComposeIntentExpect = {
-  /** Each actor row: every action_id must be in this list (local-ai eval semantics). */
+  /** Each actor row: every action_id must be in this list (ai-local eval semantics). */
   acceptable_action_ids?: string[][]
   must_include_place_ids?: string[]
 }
