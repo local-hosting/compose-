@@ -9,7 +9,7 @@ import {
   type SymbolTableEntry,
   type VocabSnapshot,
   type VocabStore,
-} from '@local-hosting/frames'
+} from '@local-hosting/airframe'
 import type { Vocabulary } from './types/vocabulary.js'
 
 export { resolveCodeById, resolveIdByCode }

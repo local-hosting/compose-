@@ -1,13 +1,13 @@
 {
-  "name": "@local-hosting/compose",
+  "name": "@local-hosting/composer",
   "packageManager": "yarn@4.18.1",
-  "version": "0.1.0",
-  "description": "Non-AI compose: lexicon/rules + languages → CompactFrame via @local-hosting/frames.",
+  "version": "1.0.0",
+  "description": "Language layer: lexicon/rules, packs, and compose → CompactFrame via @local-hosting/airframe.",
   "type": "module",
   "license": "MPL-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/local-hosting/compose.git"
+    "url": "git+https://github.com/local-hosting/composer.git"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com",
@@ -28,36 +28,47 @@
       "types": "./dist/messages/index.d.ts",
       "import": "./dist/messages/index.js",
       "default": "./dist/messages/index.js"
-    }
+    },
+    "./package.json": "./package.json",
+    "./schema/vocabulary.schema.json": "./schema/vocabulary.schema.json",
+    "./packs/*": "./packs/*",
+    "./dist/packs/*": "./dist/packs/*"
   },
   "types": "./dist/index.d.ts",
   "files": [
     "dist",
     "messages",
+    "packs",
+    "schema",
     "README.md"
   ],
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
+    "build:packs": "tsx scripts/build-packs.ts",
+    "build": "yarn build:packs && tsc -p tsconfig.build.json",
     "clean": "rm -rf dist",
     "typecheck": "tsc --noEmit -p tsconfig.json",
-    "validate": "yarn typecheck",
+    "validate": "yarn build:packs && tsx scripts/validate.ts && yarn typecheck",
     "test": "vitest run",
     "pretest": "yarn build",
     "ci": "yarn validate && yarn build && yarn test",
     "prepublishOnly": "yarn build",
     "publish:package": "npm publish --registry=https://npm.pkg.github.com",
     "test:watch": "vitest",
-    "messages:resilience:synthetic": "node scripts/generate-resilience-synthetic.mjs && node scripts/annotate-resilience-synthetic-geo.mjs",
-    "messages:everyday:geo": "yarn build && node --import tsx ../spatial-ai/scripts/annotate-corpus-geo.ts everyday-spatial && node --import tsx ../spatial-ai/scripts/annotate-corpus-geo.ts everyday-reports",
+    "messages:resilience:synthetic": "node scripts/generate-resilience-synthetic.mjs",
     "messages:resilience:social": "node scripts/import-resilience-social.mjs"
   },
   "dependencies": {
-    "@local-hosting/comms": "0.3.0",
-    "@local-hosting/frames": "0.1.0",
+    "@local-hosting/airframe": "portal:../airframe",
+    "@local-hosting/airlink": "portal:../airlink",
+    "js-yaml": "^4.1.0",
     "yaml": "^2.7.0"
   },
   "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
     "@types/node": "^22.13.10",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "tsx": "^4.19.4",
     "typescript": "^5.8.3",
     "vite": "^8.3.8",
     "vitest": "^5.1.1"

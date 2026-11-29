@@ -13,7 +13,7 @@ import {
   type LabelMap,
   type LocalSymbolTablePack,
   type SymbolKind,
-} from '@local-hosting/frames'
+} from '@local-hosting/airframe'
 
 export type ComposeWordsResult =
   | {

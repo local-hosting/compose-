@@ -11,12 +11,12 @@ permissions:
   packages: write
 
 concurrency:
-  group: compose-publish-${{ github.ref }}
+  group: composer-publish-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   publish:
-    name: publish @local-hosting/compose
+    name: publish @local-hosting/composer
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

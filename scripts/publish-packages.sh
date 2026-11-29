@@ -10,4 +10,4 @@ cd "${root}"
 YARN_ENABLE_IMMUTABLE_INSTALLS=false yarn install
 yarn build
 npm publish --registry=https://npm.pkg.github.com --access=restricted
-echo "publish-packages OK: @local-hosting/compose"
+echo "publish-packages OK: @local-hosting/composer"

@@ -5,7 +5,7 @@ import {
   SYMBOL_QUERY,
   SYMBOL_REPORT,
   SYMBOL_VERIFY,
-} from '@local-hosting/frames'
+} from '@local-hosting/airframe'
 import { expect } from 'vitest'
 import { composeWords } from '../src/index.js'
 import type { MessageCorpusId, MessageRow } from '../src/messages/types.js'
