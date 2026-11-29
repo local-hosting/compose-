@@ -1,7 +1,7 @@
 {
   "name": "@local-hosting/composer",
   "packageManager": "yarn@4.18.1",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Language layer: lexicon/rules, packs, and compose → CompactFrame via @local-hosting/airframe.",
   "type": "module",
   "license": "MPL-2.0",
@@ -58,12 +58,15 @@
     "messages:resilience:social": "node scripts/import-resilience-social.mjs"
   },
   "dependencies": {
-    "@local-hosting/airframe": "portal:../airframe",
-    "@local-hosting/airlink": "portal:../airlink",
     "js-yaml": "^4.1.0",
     "yaml": "^2.7.0"
   },
+  "peerDependencies": {
+    "@local-hosting/airframe": "*"
+  },
   "devDependencies": {
+    "@local-hosting/airframe": "portal:../airframe",
+    "@local-hosting/airlink": "portal:../airlink",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^22.13.10",
     "ajv": "^8.17.1",
