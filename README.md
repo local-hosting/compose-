@@ -1,5 +1,7 @@
 # `@local-hosting/composer`
 
+**Repo:** [local-hosting/composer](https://github.com/local-hosting/composer)
+
 Always-on, **non-AI** human text → `@local-hosting/airframe` (lexicon / rules).
 
 ```
