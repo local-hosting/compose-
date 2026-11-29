@@ -38,9 +38,22 @@ export {
 } from './vocabulary-labels.js'
 export {
   applyWireCrosswalk,
+  wireCrosswalkForCompose,
   type ComposeCrosswalkRow,
 } from './wire-crosswalk.js'
 export { defaultActionIdsForEvent } from './defaults-intent.js'
+export {
+  VOCAB_PACK_IDS,
+  compilePack,
+  listPacks,
+  loadManifest,
+  loadPack,
+  mergeVocabulary,
+  writeCompiledPacks,
+} from './load-pack.js'
+export { validateVocabularySemantics, type SemanticIssue } from './validate-semantics.js'
+export { packageRoot, packDir, vocabularyPath, manifestPath } from './paths.js'
+export type { PackManifest } from './types/pack-manifest.js'
 
 /** Re-export frames so apps (including AI) depend on compose → frames, not frames directly. */
 export {
@@ -81,7 +94,7 @@ export {
   resolveCodeById,
   resolveIdByCode,
   snapshotToTable,
-} from '@local-hosting/frames'
+} from '@local-hosting/airframe'
 
 export type {
   CompactFrame,
@@ -93,4 +106,4 @@ export type {
   SymbolTableEntry,
   VocabSnapshot,
   VocabStore,
-} from '@local-hosting/frames'
+} from '@local-hosting/airframe'

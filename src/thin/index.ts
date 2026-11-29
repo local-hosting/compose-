@@ -3,8 +3,8 @@ import {
   encodeCodesPackedBytes,
   encodeIntentPackedBytes,
   type CompactFrame,
-} from '@local-hosting/frames'
-import { planFrame, type PlanFrameResult } from '@local-hosting/frames/link'
+} from '@local-hosting/airframe'
+import { planFrame, type PlanFrameResult } from '@local-hosting/airframe/link'
 import { composeFromVocabulary } from '../compose-from-vocabulary.js'
 import { composeIntentToCompact, type IntentBodyIds } from '../intent-from-vocabulary.js'
 import type { SupportedLanguage, Vocabulary } from '../types/vocabulary.js'

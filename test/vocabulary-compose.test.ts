@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { SYMBOL_REPORT } from '@local-hosting/frames'
+import { SYMBOL_REPORT } from '@local-hosting/airframe'
 import {
   composeFromVocabulary,
   composeIntentToCompact,

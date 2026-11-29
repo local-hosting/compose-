@@ -1,17 +1,17 @@
-# `@local-hosting/compose`
+# `@local-hosting/composer`
 
-Always-on, **non-AI** human text → `@local-hosting/frames` (lexicon / rules).
+Always-on, **non-AI** human text → `@local-hosting/airframe` (lexicon / rules).
 
 ```
-spatial-ai → local-ai → compose → frames
+local-ai → composer → airframe
                      ↑
                languages + text→frame
 ```
 
-This repo owns **`SUPPORTED_LANGUAGES`** and compose. **Frames** stays grammar-only. Optional neural compose lives in `@local-hosting/local-ai` (basic) / `@local-hosting/spatial-ai` (spatial layer) and should depend on **compose**, not frames directly.
+This repo owns **`SUPPORTED_LANGUAGES`**, community **packs**, and compose rules. **Airframe** stays grammar-only. Optional neural compose lives in `@local-hosting/local-ai` and should depend on **composer**, not airframe directly.
 
 ```ts
-import { composeWords, SUPPORTED_LANGUAGES } from '@local-hosting/compose'
+import { composeWords, SUPPORTED_LANGUAGES } from '@local-hosting/composer'
 
 const result = composeWords(text, table, labels, 'es')
 ```
@@ -30,7 +30,7 @@ const result = composeWords(text, table, labels, 'es')
 | `messages/resilience/resilience-social.yaml` | 100 on-topic social posts ([upstream CrisisLex T6](https://github.com/sajao/CrisisLex/tree/master/data)) |
 
 ```ts
-import { loadResilienceBenchMessages, readMessageCorpus } from '@local-hosting/compose/messages'
+import { loadResilienceBenchMessages, readMessageCorpus } from '@local-hosting/composer/messages'
 ```
 
 Regenerate:
@@ -67,11 +67,24 @@ Vitest: `test/message-corpora.test.ts`.
 - fr: On offre de la nourriture à l’abri 🍞
 - zh-Hans: 我们需要住宿 🏠
 
+## Community packs
+
+YAML packs under `packs/`, `catalog/`, and `locales/` (formerly **`@local-hosting/vocab`**). Build and validate:
+
+```bash
+yarn build:packs
+yarn validate
+```
+
+```ts
+import { compilePack, loadPack, wireCrosswalkForCompose } from '@local-hosting/composer'
+```
+
 ## Commands
 
 ```bash
 yarn install
-yarn build && yarn test
+yarn ci
 ```
 
-Depends on `@local-hosting/frames` via the parent workspace (install from `local-hosting/` after cloning `frames`).
+Sibling clones under `local-hosting/`: `airlink`, `airframe`, `composer` (this repo). Local installs use Yarn `portal:` to those paths.

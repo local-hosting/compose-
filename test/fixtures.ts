@@ -1,4 +1,4 @@
-import type { LabelMap, LocalSymbolTablePack } from '@local-hosting/frames'
+import type { LabelMap, LocalSymbolTablePack } from '@local-hosting/airframe'
 import { SUPPORTED_LANGUAGES } from '../src/languages.js'
 
 /** Shared tip: family everyday + crisis resilience labels. */

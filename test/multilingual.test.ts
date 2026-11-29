@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { SYMBOL_QUERY, SYMBOL_VERIFY } from '@local-hosting/frames'
+import { SYMBOL_QUERY, SYMBOL_VERIFY } from '@local-hosting/airframe'
 import { composeWords } from '../src/index.js'
 import { SUPPORTED_LANGUAGES } from '../src/languages.js'
 import { readMessageCorpus } from '../src/messages/load-corpus.js'

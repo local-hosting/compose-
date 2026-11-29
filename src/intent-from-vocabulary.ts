@@ -1,4 +1,4 @@
-import { intentToCompact, type CompactFrame } from '@local-hosting/frames'
+import { intentToCompact, type CompactFrame } from '@local-hosting/airframe'
 import type { Vocabulary } from './types/vocabulary.js'
 import { codesForIds, codeForId } from './vocabulary-labels.js'
 import { vocabularyTip } from './vocabulary-table.js'

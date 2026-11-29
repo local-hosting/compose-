@@ -2,7 +2,7 @@ version: 1
 corpus: everyday-spatial
 expected_count: 8
 meta:
-  description: Family/coordination questions with session geo + map gold (spatial-ai live eval)
+  description: Family/coordination questions with session geo + map gold (live geo eval)
 messages:
   - id: evd_sp_01
     text: Kids are still at school and smoke is getting worse — should we leave or wait?

@@ -1,4 +1,4 @@
-import type { LabelMap as FramesLabelMap } from '@local-hosting/frames'
+import type { LabelMap as FramesLabelMap } from '@local-hosting/airframe'
 import {
   SUPPORTED_LANGUAGES,
   type SupportedLanguage,
