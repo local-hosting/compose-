@@ -3,12 +3,12 @@
 Always-on, **non-AI** human text → `@local-hosting/airframe` (lexicon / rules).
 
 ```
-local-ai → composer → airframe
+ai-local → composer → airframe
                      ↑
                languages + text→frame
 ```
 
-This repo owns **`SUPPORTED_LANGUAGES`**, community **packs**, and compose rules. **Airframe** stays grammar-only. Optional neural compose lives in `@local-hosting/local-ai` and should depend on **composer**, not airframe directly.
+This repo owns **`SUPPORTED_LANGUAGES`**, community **packs**, and compose rules. **Airframe** stays grammar-only. Optional neural compose lives in `@local-hosting/ai-local` and should depend on **composer**, not airframe directly.
 
 ```ts
 import { composeWords, SUPPORTED_LANGUAGES } from '@local-hosting/composer'

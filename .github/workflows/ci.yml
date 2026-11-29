@@ -26,13 +26,13 @@ jobs:
         with:
           repository: local-hosting/airlink
           token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN }}
-          ref: chore/composer-consumer
+          ref: main
           path: stack/airlink
       - uses: actions/checkout@v4
         with:
           repository: local-hosting/airframe
           token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN }}
-          ref: chore/composer-consumer
+          ref: main
           path: stack/airframe
       - uses: actions/setup-node@v4
         with:
