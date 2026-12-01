@@ -33,6 +33,8 @@ jobs:
           corepack prepare yarn@4.18.1 --activate
 
       - uses: westlane/foothold/.github/actions/install@42e0c0066905776ec0b7c174f4987ffa0d7be872
+        with:
+          token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN || github.token }}
       - name: Publish package
         run: bash scripts/publish-packages.sh
         env:
