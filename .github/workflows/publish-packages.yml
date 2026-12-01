@@ -32,7 +32,7 @@ jobs:
           corepack enable
           corepack prepare yarn@4.18.1 --activate
 
-      - uses: westlane/foothold/.github/actions/install@efb10d288999e86e6280501b85ef1ece44f2d8af
+      - uses: westlane/foothold/.github/actions/install@1d4297b388fc556964d1bf9ff769209907ee38e6
       - name: Publish package
         run: bash scripts/publish-packages.sh
         env:
