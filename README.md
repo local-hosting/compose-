@@ -85,6 +85,6 @@ import { compilePack, loadPack, wireCrosswalkForCompose } from '@local-hosting/c
 ## Commands
 
 ```bash
-foothold install   # portals sibling checkouts when present; else registry
+foothold install
 yarn ci
 ```
