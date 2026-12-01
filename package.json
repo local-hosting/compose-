@@ -2,7 +2,7 @@
   "name": "@local-hosting/composer",
   "packageManager": "yarn@4.18.1",
   "version": "1.0.1",
-  "description": "Language layer: lexicon/rules, packs, and compose → CompactFrame via @local-hosting/airframe.",
+  "description": "Language layer: lexicon/rules, packs, and compose \u2192 CompactFrame via @local-hosting/airframe.",
   "type": "module",
   "license": "MPL-2.0",
   "repository": {
@@ -56,7 +56,8 @@
     "publish:package": "npm publish --registry=https://npm.pkg.github.com",
     "test:watch": "vitest",
     "messages:resilience:synthetic": "node scripts/generate-resilience-synthetic.mjs",
-    "messages:resilience:social": "node scripts/import-resilience-social.mjs"
+    "messages:resilience:social": "node scripts/import-resilience-social.mjs",
+    "postinstall": "foothold consumer-install"
   },
   "dependencies": {
     "js-yaml": "^4.1.0",
@@ -66,8 +67,8 @@
     "@local-hosting/airframe": "*"
   },
   "devDependencies": {
-    "@local-hosting/airframe": "portal:../airframe",
-    "@local-hosting/airlink": "portal:../airlink",
+    "@local-hosting/airframe": "^0.1.0",
+    "@local-hosting/airlink": "^0.3.0",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^22.13.10",
     "ajv": "^8.17.1",
@@ -75,7 +76,8 @@
     "tsx": "^4.19.4",
     "typescript": "^5.8.3",
     "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.1",
+    "foothold": ">=0.0.4"
   },
   "engines": {
     "node": ">=26.0.0"

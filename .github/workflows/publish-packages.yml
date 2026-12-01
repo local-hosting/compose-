@@ -32,7 +32,8 @@ jobs:
           corepack enable
           corepack prepare yarn@4.18.1 --activate
 
+      - uses: westlane/foothold/.github/actions/install@0174854
       - name: Publish package
         run: bash scripts/publish-packages.sh
         env:
-          NODE_AUTH_TOKEN: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN }}
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

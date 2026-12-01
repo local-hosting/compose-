@@ -85,8 +85,6 @@ import { compilePack, loadPack, wireCrosswalkForCompose } from '@local-hosting/c
 ## Commands
 
 ```bash
-yarn install
+foothold install   # portals sibling checkouts when present; else registry
 yarn ci
 ```
-
-Sibling clones under `local-hosting/`: `airlink`, `airframe`, `composer` (this repo). Local installs use Yarn `portal:` to those paths.
